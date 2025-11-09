@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "345471811330",
+    "project_id": "elderly-care-assistant-app",
+    "storage_bucket": "elderly-care-assistant-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:345471811330:android:e1d62bcacf6a0f4c460c1b",
+        "android_client_info": {
+          "package_name": "com.example.elderly_care_assistant"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0AP4IPbZdJnTLhDemJKbnEz9EEnZ23q0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:345471811330:android:e57ed773c7722e35460c1b",
+        "android_client_info": {
+          "package_name": "com.example.neighbourhood_barter_system"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0AP4IPbZdJnTLhDemJKbnEz9EEnZ23q0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
